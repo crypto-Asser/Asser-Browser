@@ -1,0 +1,9 @@
+{
+  "version": "0.1.0",
+  "releaseNotes": [],
+  "mandatory": false,
+  "mac": {
+    "url": "",
+    "sha512": ""
+  }
+}

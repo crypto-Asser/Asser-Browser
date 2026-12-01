@@ -1,0 +1,19 @@
+appId: com.asser.browser
+productName: Asser
+asar: true
+icon: build/asser-icon.png
+files:
+  - dist/**
+  - electron/**
+mac:
+  target:
+    - dmg
+    - zip
+  category: public.app-category.productivity
+  hardenedRuntime: true
+  entitlements: build/entitlements.mac.plist
+  entitlementsInherit: build/entitlements.mac.plist
+artifactName: Asser-${version}-${arch}.${ext}
+publish:
+  provider: generic
+  url: https://updates.asser.app/updates/

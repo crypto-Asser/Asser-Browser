@@ -1,0 +1,11 @@
+{
+  "appName": "Asser",
+  "eyebrow": "ASSER · AI WORKSPACE",
+  "headline": "Your web, with context.",
+  "description": "A calm, private AI workspace for browsing, asking, and understanding.",
+  "searchPlaceholder": "Search Google or enter a URL",
+  "assistantTitle": "Ask Asser",
+  "assistantSubtitle": "Official provider connection",
+  "accent": "#a7edc4",
+  "showAssistant": true
+}
