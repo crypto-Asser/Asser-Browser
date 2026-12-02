@@ -2,7 +2,7 @@
 
 ## 0.1.1 — Tabs, navigation, and search history
 
-This release adds persistent tabs that keep each page and AI conversation separate, a working new-tab button, Back/Forward/Reload controls for the embedded page, and local Search History with clear-history support.
+This release adds persistent tabs that keep each page and AI conversation separate, a working new-tab button, Back/Forward/Reload controls for the embedded page, and local Search History with clear-history support. The home page keeps the center clean by showing only the Google-style search field.
 
 ## 0.1.0 — Initial Intel MVP
 
